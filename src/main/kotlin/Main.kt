@@ -1,3 +1,4 @@
-fun main(args: Array<String>) {
-
+fun main() {
+    Core().start()
+    Core().fight()
 }
